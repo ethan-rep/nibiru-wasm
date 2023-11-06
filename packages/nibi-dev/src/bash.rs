@@ -25,7 +25,10 @@ pub fn run_bash(cmd: String) -> Result<BashOutput, BashError> {
                 cmd: cmd.clone(),
             })
             .expect("Failed to parse bash command output as string");
-            Err(BashError::BashCmdFailed(cmd, error_json))
+            Err(BashError::BashCmdFailed {
+                cmd,
+                err: error_json,
+            })
         }
     }
 }
