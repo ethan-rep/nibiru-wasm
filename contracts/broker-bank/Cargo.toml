@@ -3,7 +3,7 @@ name = "broker-bank"
 version = "0.1.0"
 edition = "2021"
 homepage = { workspace = true }
-repository = "https://github.com/NibiruChain/nibiru-wasm"
+repository = { workspace = true }
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 [lib]
